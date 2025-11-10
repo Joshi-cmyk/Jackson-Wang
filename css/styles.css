@@ -1,0 +1,112 @@
+body{
+    background-color: #260204;
+    color: #fff;
+    
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+p{
+    font-size: 1.2em;
+}
+.CentrarNAV{
+    margin: 0 auto;
+}
+.nav-item{
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size:1.2em;
+}
+.justify-content-center{
+    text-align: center;
+}
+h2{
+    margin-bottom: 50px;
+    font-size: 2.5em;
+}
+.secLogo{
+    background-color: #000;
+    text-align: center;
+}
+.padding0{
+    padding: 0px !important;
+}
+.parrafoWANG{
+    padding-top: 50px;
+}
+.Left{
+    text-align: left;
+}
+.Right{
+    text-align: right;
+}
+.Centrar{
+    text-align: center;
+}
+.seccion{
+    margin-top: 100px;
+    padding-top: 100px;
+}
+.productos{
+    margin-bottom: 20px;
+}
+.parrafoCuadrado{
+    margin: 100px;
+}
+.btnBuy{
+    margin-top: 100px;
+    border-radius: 50px;
+    border:10px solid #fff;
+    font-size: 2em;
+    color: #fff;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 80px;
+}
+.btnBuy:hover{
+    color: #ccc;
+}
+.circulo{
+    background: #fff;
+    color: #000;
+    font-size: 35px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    margin-right: 40px;
+}
+.msnContacto{
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+.productos .col-md-3{
+    margin-bottom: 40px;
+}
+a{
+    color: #fff;
+}
+a:hover{
+    color: #ccc;
+}
+.animate-delay-05{
+    animation-delay: 0.2s;
+}
+
+.fijoArriba{
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+}
+.fijoNAV{    
+    position: fixed;
+    top: 100;
+    z-index: 101;
+    width: 100%;
+}
+.fixed-top{
+    margin-top: 80px;
+}
+.mainSlide{
+    margin-top: 120px;
+}
